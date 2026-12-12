@@ -1,0 +1,12 @@
+{
+  "name": "amer-karim-scatter-correlation",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Scatter and correlation by Amer Karim: the two means, the covariance, the correlation coefficient with its direction and strength, the least-squares line through the points and the value it predicts",
+  "type": "commonjs",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "author": "Amer Karim"
+}
